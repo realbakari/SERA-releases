@@ -5,5 +5,16 @@
         <link>https://realbakari.github.io/SERA-releases/appcast.xml</link>
         <description>Updates to SERA.</description>
         <language>en</language>
+        <item>
+            <title>1.0</title>
+            <pubDate>Wed, 02 Dec 2026 22:06:44 GMT</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Improvements and fixes.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.0/SERA-1.0.zip" length="7340744" type="application/octet-stream" sparkle:edSignature="dIieXsIji63oGl+dAGlkZsglyrTr6TG/Zo67Nv5DLOLcE0MMiyhHNrkLQ1ipO2XrFbDNMW6Hc78hojVc+doQBg=="/>
+        </item>
     </channel>
 </rss>
