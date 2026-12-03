@@ -6,6 +6,18 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.1</title>
+            <pubDate>Thu, 03 Dec 2026 00:33:24 GMT</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>What's new in SERA 1.1</h3>
+<ul><li><strong>Real tables.</strong> Tables in answers are proper tables now: aligned columns, sorting, and Copy as Markdown or TSV.</li><li><strong>See what your Mac is doing.</strong> Ask about your Mac's capacity, what's using memory, or what's taking up space, and SERA answers on-device with live cards: memory, processor, disks, battery, apps with their icons, and the biggest folders.</li><li><strong>Smarter output.</strong> JSON, CSV, logs, diffs and errors from any tool are drawn by their shape, with Raw and Copy always there.</li><li><strong>Views built by your agent.</strong> Agents can put together charts, tables, checklists, choices and forms for an answer. Buttons only run SERA's own actions and still ask when they should.</li><li><strong>Safer.</strong> Quitting SERA or the agent it works through now comes with a clear warning.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.1/SERA-1.1.zip" length="7949207" type="application/octet-stream" sparkle:edSignature="BexNovviITrFtorXZZnnKTfWpw71UVVwuuP8IBwSUa48rJQTwGmqnLjZaQmitmFYzHX+659+Rf/7KMOl/P6nAg=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Wed, 02 Dec 2026 22:06:44 GMT</pubDate>
             <sparkle:version>1</sparkle:version>
