@@ -6,6 +6,18 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.2</title>
+            <pubDate>Thu, 03 Dec 2026 09:07:11 GMT</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>What's new in SERA 1.2</h4>
+<ul><li><strong>Pop-ups shaped by what you asked.</strong> The orb's pop-up takes the form of the request: a fork of choices around the orb when SERA needs you to pick, a clear "can't do that" or "something failed" when it should, and results drawn as charts, comparisons, checklists, maps or annotated logs.</li><li><strong>Views that stay live.</strong> A view your agent shows now changes in place as the work goes on — figures roll, steps tick off, and a running clock stops when the job ends.</li><li><strong>The orb shows what's going on.</strong> Other agents gather as small orbs beside it, lit by whether they're working, waiting on you, or done. A long job becomes a satellite circling the orb, so the orb stays free for you.</li><li><strong>No agent CLI needed.</strong> SERA can now work directly through a model API key, for people without Claude Code, Codex or another agent installed.</li><li><strong>A built-in guide.</strong> Help → SERA Guide (⌘?) explains every part of SERA, from setting up to fleets and troubleshooting, with search. It's also in the menu bar panel and at <code>sera://guide</code>.</li><li><strong>HUD (preview).</strong> Panes at the edges of your screen show running agents, what's waiting on you, your Mac and the project. Turn it on in Settings, press ⌃⌥H, or say "HUD on".</li><li><strong>Easier to read and to reach.</strong> Better contrast in light mode, clearer VoiceOver announcements, and motion that respects Reduce Motion.</li><li><strong>Safer.</strong> An agent can only change its own views, keys only answer the request in front of you, and a file chip shows apps and scripts in Finder instead of opening them. OpenAI, OpenRouter and Anthropic now always use their own address, so your key only goes to that service (a custom address you set before moves to <strong>Other</strong>, key included). Plain <code>http://</code> is allowed only for this Mac and your local network. SERA also runs with macOS's hardened memory protections.</li><li><strong>Fixes.</strong> Opening the Project panel no longer cuts off the sidebar: the window widens to fit. Unsaved Memory edits survive switching Settings tabs, and repeated options in a choice or checklist are tracked separately.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.2/SERA-1.2.zip" length="8833142" type="application/octet-stream" sparkle:edSignature="UAyKGwFkC7D+XOfF9zQBPy02Qlw22cBWb164irKA6CHxFyCMy/Xg1jtwKJBANZIBNPIXhqKZKVzqKi/BVOiRAA=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Thu, 03 Dec 2026 00:33:24 GMT</pubDate>
             <sparkle:version>2</sparkle:version>
