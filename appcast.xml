@@ -6,6 +6,18 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.3</title>
+            <pubDate>Fri, 04 Dec 2026 10:42:02 GMT</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>What's new in SERA 1.3</h4>
+<ul><li><strong>Views that answer "what if".</strong> A view from your agent can work things out itself. Move a slider or tick a choice and its figures, bars and charts change at once, without asking the agent again.</li><li><strong>Charts that point at the answer.</strong> The point that matters is marked and the rest step back, with lines for an average or a goal and notes on the points worth explaining.</li><li><strong>Tables you can question.</strong> <strong>Filter</strong> keeps only the rows holding what you type, and <strong>Totals</strong> adds a total, average, lowest or highest under each column of numbers.</li><li><strong>Pin a view out.</strong> The pin on a view puts it in a small floating panel above your other windows, on every Space. It keeps updating, its buttons still answer the conversation, and it comes back after a restart.</li><li><strong>Views that update in place.</strong> When an agent changes a view it showed earlier, the view redraws where it was instead of stacking a new one. A view that keeps reading your Mac also draws a small trend line.</li><li><strong>Broken views fix themselves.</strong> If an agent sends a view SERA can't draw, SERA asks it once to correct it, and you see the fixed view.</li><li><strong>Where every conversation stands.</strong> The sidebar, SERA Bar and the orb show Needs you, Working, Failed or Done for each conversation.</li><li><strong>Pages made by the agent.</strong> For a custom diagram or a small simulation, an agent can make a page. It runs sealed off, with no internet and no files, and can only send something to the agent after you press <strong>Send</strong>.</li><li><strong>SERA learns how you like things.</strong> Switch the same kind of chart to a table twice and SERA remembers, and tells your agents too. <strong>Forget This</strong> undoes it.</li><li><strong>Computer use you can follow.</strong> When SERA works in an app for you, a visible pointer shows each action, SERA reads back what it did, and it asks before pressing Return would send or submit something. Unattended runs refuse apps you haven't approved, and text on screen is treated as content, never as instructions.</li><li><strong>Fixes.</strong> Tables in chat, routines that now fail loudly instead of quietly, and Claude's thinking kept across turns when SERA uses a model API key.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.3/SERA-1.3.zip" length="9565508" type="application/octet-stream" sparkle:edSignature="3IChLpK6ZSTDK44pGscd9Rw8LD/hcKb68oc+ZPKKF7x8Z9co1W+Yb7+fVbfAn5jub4S5xh3uIpMAFQipDR4UDQ=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Thu, 03 Dec 2026 09:07:11 GMT</pubDate>
             <sparkle:version>3</sparkle:version>
