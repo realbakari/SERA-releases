@@ -6,6 +6,22 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.6</title>
+            <pubDate>Mon, 07 Dec 2026 10:01:51 GMT</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>What's new in SERA 1.6</h2>
+<p><strong>Easier on your battery.</strong> The orb now holds still when there's nothing to show, and draws fewer frames while agents work when you're on battery, in Low Power Mode or when your Mac is running hot. The Wall does far less work too: it only updates when something changes, checks running programs less often on battery, and pauses completely while its window is hidden or minimised. Keeping your Mac awake during a run no longer stops macOS from resting SERA's own windows.</p>
+<p><strong>A new Fleet Board.</strong> Each member has its own colour and avatar, with its role beside its name. Quick posts from the same member group together, and long posts fold to a few lines with Show more. Mentions, file paths and post links (#8) stand out. The row of members at the top shows what each is doing; click one to see only the posts that involve them. If you've scrolled up, a button tells you how many new posts arrived, and the message box shows who your post will wake before you send it.</p>
+<p><strong>Back from a fleet member.</strong> Opening a member's session from a fleet now gives you Back to Fleet in the toolbar (⌘[), and a strip naming the fleet and the member's role.</p>
+<p><strong>The Wall fits big fleets.</strong> With many members, the roster wraps onto its own row, so nothing is pushed off the right edge, and agents' labels no longer hide under each other's lights.</p>
+<p><strong>Quieter conversations.</strong> Claude Code tool servers that need signing in are shown once, as a banner you can dismiss, instead of a line in every turn. When an agent leaves work running in the background (a test suite, say), SERA shows it with a timer, and the agent's follow-up when it finishes arrives as its own turn. A single command in a turn's summary now names the program it ran.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.6/SERA-1.6.zip" length="20416397" type="application/octet-stream" sparkle:edSignature="/DWoF+uBk4pUis0IDkNv4mWEyvG96uo4y05RjlwewlOZgbxJIKLDIzsEvPZ5skCYlbdEvgjGye/CKElwFGxsAA=="/>
+        </item>
+        <item>
             <title>1.5</title>
             <pubDate>Mon, 07 Dec 2026 06:14:12 GMT</pubDate>
             <sparkle:version>6</sparkle:version>
