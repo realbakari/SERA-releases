@@ -6,6 +6,26 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.8</title>
+            <pubDate>Mon, 07 Dec 2026 13:26:52 GMT</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>What's new in SERA 1.8</h2>
+<p><strong>Chat stays where you put it.</strong> While an agent is working, scrolling up no longer pulls you back down as new text arrives. Where you stop decides: at the bottom it follows again, anywhere else it stays.</p>
+<p><strong>Paste images straight into chat.</strong> Copy a picture or a file anywhere, then press ⌘V in the message box to attach it.</p>
+<p><strong>Screenshots show in the conversation.</strong> When an agent takes a screenshot, the picture appears under that step, as Claude Code shows it. Click it to open it in Preview, or right-click to copy it or show it in Finder. A folded turn shows small previews of its pictures.</p>
+<p><strong>Only the MCP servers you chose.</strong> Claude Code now gets the servers you set up in SERA and nothing else, so servers you never picked no longer appear. To use Claude Code's own servers as well, turn on "Also use Claude Code's own servers" in Settings → Agents.</p>
+<p><strong>A shorter fleet plan.</strong> Each member shows as a short summary (name, role, agent and the start of its brief) with an Edit button, and the plan's raw JSON no longer shows after the card.</p>
+<p><strong>Wake a member that's done.</strong> Post to a finished or stopped fleet and it starts again, waking whoever you name. The message box says so before you post.</p>
+<p><strong>Subagent reports, not Claude's notes.</strong> Tasks and chat show what a subagent actually reported, without "This agent's report was delivered to you as a message…" or Claude's harness notes.</p>
+<p><strong>A Fleet Board for big screens.</strong> Posts are a size larger and sit in a centred reading column. On a wide window, everyone on the fleet is listed down the side with what they're doing and what they reported; click one to see only their posts.</p>
+<p><strong>The Wall with big sessions.</strong> A long plan fades out at the bottom of its pane instead of being cut through a line, and the alert about steps claimed but not checked names each agent once ("bugs-cli ×4").</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.8/SERA-1.8.zip" length="20482535" type="application/octet-stream" sparkle:edSignature="W/OPy3pidfF2jZtQvbA1/lsrX2G0J1cp5NJp6QlgPIwkC0IqpZ9v/LPukMwS3NiE+qVD7oh4NJxL14TOPWUJCA=="/>
+        </item>
+        <item>
             <title>1.7</title>
             <pubDate>Mon, 07 Dec 2026 11:18:16 GMT</pubDate>
             <sparkle:version>8</sparkle:version>
