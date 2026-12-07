@@ -6,6 +6,19 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.5</title>
+            <pubDate>Mon, 07 Dec 2026 06:14:12 GMT</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>What's new in SERA 1.5</h2>
+<p><strong>The Wall, as a preview.</strong> Choose Agent ▸ Open the Wall (⌃⌘W) to open a big window showing what a conversation's agents and fleet are doing. It maps the project with the files they're touching, shows what they're doing right now (reading, editing, testing, waiting on you), lists what they claimed next to what was actually proved, and puts a timeline at the bottom you can drag to see any earlier moment. Anything that needs you is lit at the top. It's an early version, so tell us what works and what doesn't.</p>
+<p><strong>Send feedback from SERA.</strong> Help ▸ Send Feedback… and the PREVIEW · FEEDBACK button on the Wall open a new issue on SERA's releases page in your browser, with SERA's version and the macOS version filled in. Nothing is sent until you post it.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.5/SERA-1.5.zip" length="20346120" type="application/octet-stream" sparkle:edSignature="GMwAcZeUJ6mehzrTuqFxMzhdJqxJZ3A8cNLfYE1a12PgG/EmOQ+kXvbrBu5JVJJwDICJOfkKDIVbD8qnKSgwDA=="/>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Mon, 07 Dec 2026 05:29:56 GMT</pubDate>
             <sparkle:version>5</sparkle:version>
