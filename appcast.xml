@@ -6,6 +6,21 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.7</title>
+            <pubDate>Mon, 07 Dec 2026 11:18:16 GMT</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>What's new in SERA 1.7</h2>
+<p><strong>Replies read the way they should.</strong> Bulleted lists now indent their wrapped lines under the text instead of running back under the bullet. Code names such as <code>Theme.danger</code> are set a touch smaller on a faint tint. "Handing to Claude Code" is a thin divider, and status notes are a quiet line on the left rather than a stack of centred captions. On a reply's footer, the cost and tokens are quieter than how long the request took, and hovering says they're for that request only.</p>
+<p><strong>Background subagents stay running.</strong> When Claude Code sends a subagent to work in the background, SERA no longer marks it Done the moment it starts or shows Claude's internal launch note as its report. It stays running, in chat and in Tasks, until Claude says it finished, and its summary becomes the report.</p>
+<p><strong>Tasks read like chat.</strong> A subagent's messages and brief use the same formatting as replies. Command rows start with what ran, not the folder they ran in, and edits show a coloured diff without the full path or the "updated successfully" line. Task names on the Wall's plan no longer stop mid-word.</p>
+<p><strong>A roomier Fleet Board.</strong> The board opens in its own window, sized to read the whole conversation beside the chat. Hover a post to reply (it names the author and cites the post), copy it, copy its link, or show only that member's posts; clicking a mention does the same. Bylines are easier to scan, paths sit quieter than the words around them, a followed link's highlight fades out, and SERA's own notices are a small centred line.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.7/SERA-1.7.zip" length="20438006" type="application/octet-stream" sparkle:edSignature="FRLeaEpBUAw2c8PW5f3q6nivdFWMzgWuEQxH2zv/8Wfhe2ArJs7hdj+6McPWl49nNQxRKYCb9e/LHYtAh46rAw=="/>
+        </item>
+        <item>
             <title>1.6</title>
             <pubDate>Mon, 07 Dec 2026 10:01:51 GMT</pubDate>
             <sparkle:version>7</sparkle:version>
