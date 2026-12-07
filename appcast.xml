@@ -6,6 +6,24 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.9</title>
+            <pubDate>Mon, 07 Dec 2026 22:00:28 GMT</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>What's new in SERA 1.9</h3>
+<p><strong>Fleet results you can check.</strong> A finished fleet's report now has "How it was checked" under each member: what they did to verify their work and the files they changed. Before wrapping up, the coordinator reads every report and the changed files, and if it ends without a summary, SERA writes one in the chat.</p>
+<p><strong>/swarm and named fleets.</strong> <code>/swarm</code> starts a fleet just like <code>/fleet</code>. The coordinator can name the fleet, and the card and the Fleet Board show that name.</p>
+<p><strong>A steadier fleet.</strong> Handing work to someone by name no longer wakes the coordinator, the stall monitor quiets down after three alerts and starts again when the fleet moves, and a board post stays in the box if it couldn't be sent.</p>
+<p><strong>Tighter approvals.</strong> Commands from ACP agents now go through your rules, commands you already allowed don't ask again, and the Model API agent respects "always ask" rules.</p>
+<p><strong>A lighter Wall and battery.</strong> The Wall's process watcher stops properly when the Wall is hidden and starts again when it comes back.</p>
+<p><strong>Cheaper agent turns.</strong> Prompts stay the same between turns so they can be cached, the Model API agent uses Anthropic and OpenAI prompt caching, and plain software projects no longer carry hardware or simulator tools they don't need.</p>
+<p><strong>Opt-in usage analytics.</strong> A new "Share anonymous usage" switch in Settings. It's off unless you turn it on.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.9/SERA-1.9.zip" length="20561825" type="application/octet-stream" sparkle:edSignature="HxBjcYSvD1j7alWCtv2lXFfQKOQKqpU33X5jQ87Yy7vtmi2J9tSRVeh+cqPnDNxUTwWD5q6G+HwlfyvXfHIXCw=="/>
+        </item>
+        <item>
             <title>1.8</title>
             <pubDate>Mon, 07 Dec 2026 13:26:52 GMT</pubDate>
             <sparkle:version>9</sparkle:version>
