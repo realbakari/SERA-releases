@@ -6,6 +6,19 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.11.1</title>
+            <pubDate>Tue, 08 Dec 2026 22:49:07 GMT</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>What's new in SERA 1.11.1</h4>
+<p><strong>Fleet members know about #channels.</strong> The tools every member uses now say that a post to a #channel wakes everyone in it, and that a member is woken when someone posts to a channel it's in. Before, only the coordinator was told.</p>
+<p><strong>Clearer rules for the coordinator and /deep-plan.</strong> The coordinator is told why it leaves edits to the members: their changes stay in copies you review and land. /deep-plan is told you read the plan, not the search, so findings go into the plan.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.11.1/SERA-1.11.1.zip" length="21066932" type="application/octet-stream" sparkle:edSignature="JGdFb7Aen5/0fKt+WxfrzyjG0jKpFqA6hq0kkdrSZs73LWVqviDZy4aiW5eBGEqqL2oMQhuSrUnipcOKT3dBCg=="/>
+        </item>
+        <item>
             <title>1.11</title>
             <pubDate>Tue, 08 Dec 2026 04:59:57 GMT</pubDate>
             <sparkle:version>13</sparkle:version>
