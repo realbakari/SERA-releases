@@ -6,6 +6,21 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.11</title>
+            <pubDate>Tue, 08 Dec 2026 04:59:57 GMT</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>What's new in SERA 1.11</h3>
+<p><strong>A Graph of your fleet.</strong> The Fleet Board's new Graph tab shows who talks to whom and how much, which verifier checks which author, and who was asked something and hasn't answered yet.</p>
+<p><strong>Scrub back through a fleet.</strong> The Overview has a timeline. Drag it to any moment to see who was working, waiting or reported then and what had just happened; Live brings you back to now.</p>
+<p><strong>#channels.</strong> Members who share a concern can share a channel: a post to #parser wakes everyone in it, without naming each one. The Board can show one channel at a time, and each post says which channels and people it went to. A paused member stays paused until someone names it.</p>
+<p><strong>Your own keyboard shortcuts.</strong> Settings → General → Shortcuts opens keybindings.json. Change a key, save, and the menus follow at once. SERA tells you about any line it can't use, such as a key macOS or the message box already owns, or one two commands both want. Reset to Defaults puts the file in the Trash.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.11/SERA-1.11.zip" length="21066640" type="application/octet-stream" sparkle:edSignature="U9KoEhO50LXdn3NjZQPB8aWICA3GdJ0xAHwMuFgwEH21psX1drQ+3SGZF/0pg8cKst0Kmt/iNpe5e3uldXpFAw=="/>
+        </item>
+        <item>
             <title>1.10</title>
             <pubDate>Tue, 08 Dec 2026 02:33:10 GMT</pubDate>
             <sparkle:version>12</sparkle:version>
