@@ -6,6 +6,23 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.9.1</title>
+            <pubDate>Tue, 08 Dec 2026 00:04:10 GMT</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>What's new in SERA 1.9.1</h3>
+<p><strong>Background commands without the flood.</strong> A command an agent left running now finishes as one quiet line: how it ended and the command, shortened in the middle. Several that finish together share one row ("3 background commands finished · 1 failed"), and a subagent's own commands stay out of your conversation.</p>
+<p><strong>Your messages are yours.</strong> Requests SERA sends the agent itself, like a goal's nudge or a view repair, show as a small "SERA asked the agent" note instead of your bubble, and stay out of ↑ recall and exports. Mentioning another chat with @ shows "Included: …" rather than pasting it into your message.</p>
+<p><strong>More private.</strong> SERA's connection key for Claude Code is no longer visible in the process list, and SERA's folder in Application Support is readable by you only.</p>
+<p><strong>Fewer leaks.</strong> Serial ports really close, terminals no longer inherit SERA's open files, and figures, the 3D board, import sheets and the MCP server free what they hold.</p>
+<p><strong>Steadier cards and updates.</strong> Odd numbers from agents can't crash a card, live views refresh at most once a second, and an update that failed won't install later anyway.</p>
+<p><strong>Bench instruments on your network</strong> can be found again: the shipped app now asks for local network access.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.9.1/SERA-1.9.1.zip" length="20606000" type="application/octet-stream" sparkle:edSignature="x2neELTSo730IA1auSf2kl0R6C0A/osfGPwD6mYFNdZI/sSVbVjftUoAYgMEfNS1VmRHJmMGOD3icoH9+tS2CA=="/>
+        </item>
+        <item>
             <title>1.9</title>
             <pubDate>Mon, 07 Dec 2026 22:00:28 GMT</pubDate>
             <sparkle:version>10</sparkle:version>
