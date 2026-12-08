@@ -6,6 +6,24 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.10</title>
+            <pubDate>Tue, 08 Dec 2026 02:33:10 GMT</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>What's new in SERA 1.10</h3>
+<p><strong>Background commands in one line.</strong> However many finish, the conversation gets a single row ("40 background commands finished · 1 failed"); click it for the list, failures first. Three or more still running share one line too, and conversations from earlier versions fold the same way.</p>
+<p><strong>Conversations in a real database.</strong> SERA now saves to a SQLite database, a little at a time and off the main thread, so long histories save quickly. Your conversations move in on first launch, a plain conversations.json copy is still kept up to date, and searching in ⌘K looks through everything that was said.</p>
+<p><strong>A Fleet Board with tabs.</strong> Overview shows who's working, waiting, blocked or passed at a glance; Board adds search, filters, who each post is for and a "New" line where you left off; Members lists each agent with its model, cost and last report, with Open Session, Message, Pause and Stop. Coordinators can pause a member, name a group with @prefix*, switch a member's model, and members who were asked something and went quiet get a nudge.</p>
+<p><strong>Reviewing changes.</strong> Side-by-side diffs gain j/k, comments on a line or range, and a marker on the change you're on. Edits in the conversation show their actual lines under Show Changes. Rewinding shows each file's diff before you go back.</p>
+<p><strong>Edit &amp; Branch.</strong> Change an earlier request and try it again in a copy of the conversation, leaving the original as it was.</p>
+<p><strong>Edit a plan before it runs.</strong> Plan cards have Edit: Start, a hand-off or a fleet carries out your version.</p>
+<p><strong>Open In and Run.</strong> Open a conversation's folder in your editor, Terminal, Ghostty, iTerm2 or Warp from the toolbar or the sidebar, run the project's scripts from a Run menu, and choose whether a new conversation works in the folder or on a new branch. Sidebar pills filter to what needs you, what's working, and what's done.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.10/SERA-1.10.zip" length="20873043" type="application/octet-stream" sparkle:edSignature="I3jRPJ2VoHB+m04PQUwrtmVOdatakgh0ZxJox0JzTp9QD6QVPGNhCLqKnONqUS+3lPVDUGNjXh+dM0na3V+fAw=="/>
+        </item>
+        <item>
             <title>1.9.1</title>
             <pubDate>Tue, 08 Dec 2026 00:04:10 GMT</pubDate>
             <sparkle:version>11</sparkle:version>
