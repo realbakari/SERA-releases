@@ -6,6 +6,17 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.14</title>
+            <pubDate>Wed, 09 Dec 2026 10:45:59 GMT</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<ul><li><strong>SERA remembers.</strong> A few minutes after a conversation goes quiet, SERA notes your projects, people, decisions and preferences under Learned in SERA Memory. It uses Apple Intelligence on this Mac when it's on, otherwise Claude Code's small model. Turn it off in Settings → Memory.</li><li><strong>Recall that scales.</strong> When Memory grows long, the voice and agents get your standing rules, the newest notes, and the ones that bear on what you're asking.</li><li><strong>Checks its own work.</strong> Agents and the voice confirm a change took (reading the file back, running the test) before saying it's done, and say so when they couldn't check.</li><li><strong>A better voice.</strong> Answers news briefly instead of offering help, never repeats your message back, hears "Sarah" and "Sierra" as SERA, and knows your project names. Follow-ups like "was that right?" keep the conversation, and the on-device model's refusals are never spoken.</li><li><strong>Agent setup notice</strong> has a Check Again button and looks again when you come back to SERA, so a newly installed Antigravity shows up.</li><li>Sidebar rows no longer list temporary ports; the rename box opens with the current title; the voice's access token stays off the command line.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.14/SERA-1.14.zip" length="21923948" type="application/octet-stream" sparkle:edSignature="enT6Nu/SnGeelY+eZ6hXVfmWGWWh1PXAk2BDoOpc6Ed6klfxjNPECcQpn2Xn+rBYCwXSt+z12r6U3FnkQdB3Cw=="/>
+        </item>
+        <item>
             <title>1.13</title>
             <pubDate>Wed, 09 Dec 2026 06:46:02 GMT</pubDate>
             <sparkle:version>16</sparkle:version>
