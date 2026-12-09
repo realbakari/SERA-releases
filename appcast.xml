@@ -6,6 +6,25 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.13</title>
+            <pubDate>Wed, 09 Dec 2026 06:46:02 GMT</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>What's new in SERA 1.13</h4>
+<p><strong>Widgets and app views in the chat.</strong> When an agent makes a small page (a chart, a counter, a form), it shows right in the conversation, sandboxed, and its buttons can send you a message to approve. MCP servers that offer their own views show them under the tool's result.</p>
+<p><strong>Bring Your Setup.</strong> Plugins → Bring Your Setup brings the MCP servers, skills and rules from Claude Code, Codex, Gemini, Cursor and Antigravity into SERA as one plugin you can undo. Servers that need a key stay off until it's filled in.</p>
+<p><strong>Pictures open in SERA.</strong> Screenshots and images in the chat open in SERA's own viewer, with zoom and the next and previous picture.</p>
+<p><strong>Subagents fold together.</strong> When an agent starts several subagents at once, they sit under one row ("Running 12 subagents") that opens to their cards, and the line under the chat says how many are at work.</p>
+<p><strong>A light on the message box.</strong> While the agent works, a faint light circles the message box. It goes out when something waits on you, and stays still with Reduce Motion on.</p>
+<p><strong>Pasted Markdown stays formatted,</strong> and the conversation title menu has what you need for the conversation in one place.</p>
+<p><strong>Rules from every agent.</strong> The Rules panel shows your global rules beside each project's.</p>
+<p><strong>Fixes.</strong> Subagents that finish in the background no longer stay "running" in the chat and in Tasks. Codex and other agents connected over ACP, the bench, automations, device runs, approvals and voice all got fixes. Anonymous usage, when you've turned it on, now counts your first open.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.13/SERA-1.13.zip" length="21897050" type="application/octet-stream" sparkle:edSignature="CltA8y9cH0jILGsanG+xP/cdo5NzpWauJ5g8fu6PgMFzPN2FZlAEVcpfg/7qmPR82e6xxscKpkQX4dB+iZMaCg=="/>
+        </item>
+        <item>
             <title>1.12</title>
             <pubDate>Wed, 09 Dec 2026 01:46:19 GMT</pubDate>
             <sparkle:version>15</sparkle:version>
