@@ -6,6 +6,22 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.12</title>
+            <pubDate>Wed, 09 Dec 2026 01:46:19 GMT</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>What's new in SERA 1.12</h4>
+<p><strong>Plugins.</strong> A new Plugins window (in the sidebar, or Window → Plugins) lists the public plugin catalogues from Antigravity: a featured plugin, shelves by category, and search. Adding one copies its skills into Claude Code, Codex and Antigravity, never over skills of your own, and puts its MCP servers in SERA's library, switched off until any key it needs is filled in. It tells you before you add one if the plugin signs in to a service or downloads a tool the first time it's used.</p>
+<p><strong>A tidier sidebar.</strong> Automations, Plugins, Usage and a More menu now sit above Settings.</p>
+<p><strong>Commands say what they're for.</strong> Every command an agent runs, in the chat and in Tasks, leads with what it does ("Edit sketch.js, then run the tests in sketch.js"), with the command beneath. If the agent didn't describe a command, SERA reads it.</p>
+<p><strong>Fleets know their budget.</strong> Members and the coordinator are told the fleet's spending limit and how much has been spent, so they keep turns short.</p>
+<p><strong>Cheaper slow conversations.</strong> With the Model API agent on Anthropic, a reply after a pause of 5 to 60 minutes no longer pays to cache the whole conversation again.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.12/SERA-1.12.zip" length="21308929" type="application/octet-stream" sparkle:edSignature="T37lcRDPLJHcohL3lIZBOBArLceig4+bI/ZqXCT0L2qdjhDI0UYJFH9kYCF54ONIKKcbo7Et2cJGumVjh9twAQ=="/>
+        </item>
+        <item>
             <title>1.11.1</title>
             <pubDate>Tue, 08 Dec 2026 22:49:07 GMT</pubDate>
             <sparkle:version>14</sparkle:version>
