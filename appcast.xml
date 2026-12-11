@@ -6,6 +6,22 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.15</title>
+            <pubDate>Fri, 11 Dec 2026 08:30:01 GMT</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>New</h3>
+<ul><li><strong>Dictate into any app</strong> with ⌃⌥D. SERA tidies what you say (no "um", no repeated words) and spells your own names and terms the way you list them in Settings → Voice.</li><li><strong>SERA catches you up</strong> when you come back to the Mac after ten minutes away: what finished, what didn't, and what waits on you.</li><li><strong>A new Settings window.</strong> Pages in a sidebar, a line under each title that says how things stand, one sentence under each setting, and the fix right where a setting is blocked (for example, when this Mac hasn't allowed SERA's notifications).</li><li><strong>Choose SERA's voice by hearing it.</strong> Each natural voice has a play button, so you can listen before you pick.</li><li><strong>iPhone Duo in the Device panel.</strong> SERA shows the screen that's lit, folded or open, and the panel says which one you're looking at.</li></ul>
+<h3>Better</h3>
+<ul><li>The message box is one piece: Add on the left, and on the right the button for what comes next (Talk when it's empty, Send when you've typed, Stop while the agent works).</li><li>While an agent works, the conversation says what step it's on instead of just "Working".</li><li>Commands in the conversation are coloured like a terminal: the program, its flags and quoted text stand apart. Edits show their changes more clearly.</li><li>Approvals no longer say the command twice.</li><li>New conversations open with SERA's mark above the question.</li></ul>
+<h3>Fixed</h3>
+<ul><li>Hiding the sidebar no longer sends New Conversation into the toolbar's overflow menu.</li><li>The Device panel no longer fails with "This session identifier is currently in use" or "already in use by a different session" after SERA quits or crashes, and it recovers when Xcode says a simulator isn't ready yet.</li><li>A simulator that finished starting is no longer reported as "took too long".</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.15/SERA-1.15.zip" length="22022159" type="application/octet-stream" sparkle:edSignature="VDhjbcw5LyPYObycK4ORIpfcmF4+o090IF+ZbcLyxTehTYsReS1yIuAv2ukSZCeR4UlKItu/dyE3NYjvMIozDQ=="/>
+        </item>
+        <item>
             <title>1.14</title>
             <pubDate>Wed, 09 Dec 2026 10:45:59 GMT</pubDate>
             <sparkle:version>17</sparkle:version>
