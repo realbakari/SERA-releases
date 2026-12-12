@@ -6,6 +6,22 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.16</title>
+            <pubDate>Sat, 12 Dec 2026 22:03:46 GMT</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p><strong>The desktop Orb</strong></p>
+<p>The Orb follows your pointer with more depth and clearer lighting during speech. Pinch to resize it, or use the new VoiceOver actions. Reduce Motion keeps it steadier.</p>
+<p><strong>Conversations and recovery</strong></p>
+<p>Return to saved drafts after quitting. Queued messages come back paused so you can review them before they send. Large projects and nested conversations are easier to navigate.</p>
+<p><strong>Engineering and agent activity</strong></p>
+<p>Follow agents on the Wall, inspect changes and review decisions. Bench Wall adds support for testing compatible ESP32-S3 firmware with a separately configured simulator. Simulation covers selected peripherals and still needs confirmation on real hardware.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.16/SERA-1.16.zip" length="23308320" type="application/octet-stream" sparkle:edSignature="su4NP2tyhypAHBPuW73ZYwGeXw7pPaclN/5UrWzJYNmeJTDR7jXRg0qfDOTp18/+TL9ogfQt6EYrwgW1L0c5Dg=="/>
+        </item>
+        <item>
             <title>1.15</title>
             <pubDate>Fri, 11 Dec 2026 08:30:01 GMT</pubDate>
             <sparkle:version>18</sparkle:version>
