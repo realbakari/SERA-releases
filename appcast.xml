@@ -6,6 +6,26 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.17</title>
+            <pubDate>Mon, 21 Dec 2026 10:54:08 GMT</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p><strong>Computer use</strong></p>
+<p>SERA can now drag in other apps: move a slider, drop a card onto a target or draw a shape, and it lets go if you move the mouse. It types, clicks and presses shortcuts faster, shows a short checklist beside the app it's working in, lights each key as it presses it, and can circle a spot on screen to show you where something is. Your own mouse and keyboard come first, and it waits for a pause in your typing before bringing another app forward.</p>
+<p><strong>Control and safety</strong></p>
+<p>Choose whether an agent may only look at an app or act in it too, for one project or for all of them. Every approval and computer-use action is recorded, so the Wall shows what an agent was allowed to do and what it did. Agents can't type passwords, keys or tokens, and SERA asks again if a window changes after you approve a press.</p>
+<p><strong>Remote computers and agents</strong></p>
+<p>Add a desktop elsewhere, such as a VM or a test machine, in Settings → Agents → Remote Computers. You can also hand a whole task to a computer-use agent in a sandbox: SERA shows its plan and asks you before each action.</p>
+<p><strong>Replies and design</strong></p>
+<p>Views in a reply draw while it's still arriving, and cards fill more of the conversation. The computer-use bar and checklist are clear glass, and the orb's Stop button is no longer red, because stopping keeps what's done.</p>
+<p><strong>Fixes</strong></p>
+<p>A click that worked without visibly changing the window, such as a save, is no longer reported as missed.</p>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.17/SERA-1.17.zip" length="23198992" type="application/octet-stream" sparkle:edSignature="UCLSYXloDqvn92RF2TwhLt9Tgn9Wjqx8EHltWQrVU/92QftUBMCWB8c5Rp7PKn/MhVPOk6Hrz32AwHsyuSkTCA=="/>
+        </item>
+        <item>
             <title>1.16</title>
             <pubDate>Sat, 12 Dec 2026 22:03:46 GMT</pubDate>
             <sparkle:version>19</sparkle:version>
