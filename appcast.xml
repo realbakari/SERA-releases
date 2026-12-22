@@ -6,6 +6,26 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.19</title>
+            <pubDate>Tue, 22 Dec 2026 09:45:11 GMT</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Run a board's firmware before the board exists</h3>
+<p>Firmware for STM32F0, G0 and C0 boards now builds and runs on your Mac, with nothing to install but Xcode. Choose <strong>Run Firmware</strong> on the Bench Wall to see the LEDs light on your layout, read the serial port, turn the sensors and hold the buttons. SERA wires the simulated chip from your schematic and names mistakes such as a clock left off or a missing pull-up. It's a simulation, not a measurement: what it can't stand in for is listed as not simulated.</p>
+<h3>Voice and approvals</h3>
+<ul><li>Asked aloud, an approval is one short question, such as "Okay to run the tests, using npm?", instead of the whole command. Say "what is it?" to hear more.</li><li>SERA picks its moment to ask aloud: not over your typing, not during a call, and not while you're away.</li><li>Ask "how's it going?" or "is anything waiting on me?" and SERA knows what your agents are doing.</li><li><strong>Allow … in This Conversation</strong> stops SERA asking for the same thing again until it quits. Anything risky or different still asks.</li><li>When a request is flagged as risky, Deny is the prominent button.</li><li>Clicking the orb and saying "yes" while a request is waiting now answers it.</li></ul>
+<h3>Design</h3>
+<ul><li>The orb's cards grow out of the orb and never overlap when one replaces another. Long commands and answers scroll, with the buttons always in view.</li><li><strong>Allow</strong> and <strong>Deny</strong> in a conversation stay easy to read while you're in another app.</li><li>The HUD opens at its final size and keeps its panes clear of the orb.</li></ul>
+<h3>Hardware</h3>
+<ul><li>Each capacitor is placed right beside the chip pin it serves, and temperature and humidity sensors sit as far from warm chips as the board allows.</li><li>Routing answers within about 40 seconds and keeps the best of several tries.</li><li>Before a board is frozen for fabrication, footprints the project drew itself are compared with the datasheet's numbers, and anything still open is shown first.</li><li>Agents can look at a datasheet page as a picture, so drawings and graphs no longer stop a board.</li></ul>
+<h3>Fixes</h3>
+<ul><li>Claude Code no longer gives up on SERA's tools after a minute, so approvals and questions can wait for you.</li><li>A hardware run waits for its helper agents before it ends.</li><li>Ground planes add one via for pads that share a spot, and keep new holes clear of the ones around them.</li><li>A measurement exactly 5% from what was claimed counts as agreeing.</li><li>Bare test pads are left out of the parts list and the placement file.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.19/SERA-1.19.zip" length="23581765" type="application/octet-stream" sparkle:edSignature="q9MG2y58eCRaZBDgSD8U4RlUKlZc+sigdLxsK+lEdUn6ZCUC31/c9GTn/x0k8cwzcdITpKHPmMRdQ+tdDQT/CQ=="/>
+        </item>
+        <item>
             <title>1.18</title>
             <pubDate>Tue, 22 Dec 2026 02:41:33 GMT</pubDate>
             <sparkle:version>21</sparkle:version>
