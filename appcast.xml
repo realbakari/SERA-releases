@@ -6,6 +6,26 @@
         <description>Updates to SERA.</description>
         <language>en</language>
         <item>
+            <title>1.18</title>
+            <pubDate>Tue, 22 Dec 2026 02:41:33 GMT</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Computer use</h3>
+<p>SERA can now work in an app behind your windows while you're busy in another one: your pointer and keyboard stay yours. Apps that only take clicks in front, such as Chrome, get the front for a moment at a pause in your typing, then hand it back. Agents can send up to 20 steps at once, so long jobs like drawing a diagram need far fewer round trips, and clicks, keys and typing are quicker. The orb fades away while SERA works, so it never covers what it's clicking.</p>
+<h3>Voice</h3>
+<p>Spoken answers start sooner, say the result instead of narrating each step, and don't all begin the same way. "Hey SERA" works again after you stop a spoken request or it ends in an error.</p>
+<h3>Approvals</h3>
+<ul><li>Return can't approve a command with hidden characters, and every approval card shows those characters in red where they sit.</li><li>Approval rules catch commands that could slip past them before, such as one after a Windows line ending or written with braces.</li><li>Plan first now covers agents using your apps: they can look while planning, but clicks and typing wait for Start.</li><li>A change to several files is judged by the strictest file, not the first.</li></ul>
+<h3>Design</h3>
+<p>Conversations that are working or waiting for you sit together under <strong>Active</strong>. Agents you haven't installed show how to install them, Settings pages say less, pickers fit their lists, and warnings are readable in light mode.</p>
+<h3>Fixes</h3>
+<ul><li>Opening Settings → Agents could freeze SERA, and so could an agent working with no project open.</li><li>SERA no longer crashes when asked to listen with no microphone connected.</li><li>A conversation with a Claude model through its API carries on after SERA restarts, and its cost estimates use current prices.</li><li>Models used through their API don't replace a file they've only read the start of, and SERA doesn't run actions from a reply that was cut off.</li><li>Stopping a remote task while it waits for your approval no longer starts it again.</li><li>A branch folder holding commits on no branch is kept instead of removed.</li><li>Hardware: Gerbers always have freshly filled planes, simulation reads a 1M resistor and PNP transistors correctly, and a schematic with sub-sheets no longer loses its parts when synced to a board.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/realbakari/SERA-releases/releases/download/v1.18/SERA-1.18.zip" length="23294319" type="application/octet-stream" sparkle:edSignature="q43/t4f11HeSQsgIBxgXv+7m7p0eBri8/TuD8FNyv67yYQSAHSKyKrGtS14EkuWHO2iQ9HQKcBA+7JelEi8eAQ=="/>
+        </item>
+        <item>
             <title>1.17</title>
             <pubDate>Mon, 21 Dec 2026 10:54:08 GMT</pubDate>
             <sparkle:version>20</sparkle:version>
